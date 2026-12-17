@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=AmneziaWG Desktop
+GenericName=VPN client
+GenericName[ru]=VPN-клиент
+Comment=Manage AmneziaWG tunnels
+Comment[ru]=Управление туннелями AmneziaWG
+Exec=awgdesktop
+Icon=awgdesktop
+Terminal=false
+Categories=Network;
+Keywords=VPN;Amnezia;WireGuard;AWG;
+StartupNotify=true

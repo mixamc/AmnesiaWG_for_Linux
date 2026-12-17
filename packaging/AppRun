@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+# Also work when the user runs squashfs-root/AppRun without the FUSE runtime.
+APPDIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd -P)
+export APPDIR
+# qt.conf points at our plugins. Do not mix in plugins from a different Qt.
+unset QT_PLUGIN_PATH QT_QPA_PLATFORM_PLUGIN_PATH
+exec "$APPDIR/usr/bin/awgdesktop" "$@"

@@ -1,0 +1,10 @@
+Package: awgdesktop
+Version: 1.0.0
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: AmneziaWG Desktop contributors
+Depends: libqt6widgets6, libqt6dbus6, libqt6svg6, qt6-qpa-plugins, libarchive13, iproute2, nftables, polkitd, pkexec, systemd, kmod
+Recommends: systemd-resolved | openresolv
+Description: AmneziaWG desktop VPN client
+ Qt interface, profile management and a configurable IPv4/IPv6 kill switch.

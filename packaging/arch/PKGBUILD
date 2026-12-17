@@ -1,0 +1,14 @@
+# Build a local checkout: cd packaging/arch && makepkg -si
+pkgname=awgdesktop
+pkgver=1.0.0
+pkgrel=1
+pkgdesc='AmneziaWG Desktop VPN client with Qt GUI and optional kill switch'
+arch=('x86_64' 'aarch64')
+license=('MIT' 'GPL-2.0-only')
+depends=('qt6-base' 'qt6-svg' 'kwindowsystem' 'libarchive' 'systemd' 'kmod' 'polkit' 'iproute2' 'nftables')
+makedepends=('go>=1.26' 'cmake' 'gcc' 'git')
+optdepends=('openresolv: DNS management without systemd-resolved')
+_project="$(realpath "$startdir/../..")"
+build() { cd "$_project"; ./scripts/build.sh; ./scripts/licenses.sh; }
+check() { cd "$_project"; go test ./...; ctest --test-dir build --output-on-failure; }
+package() { cd "$_project"; ./scripts/stage.sh "$pkgdir"; }

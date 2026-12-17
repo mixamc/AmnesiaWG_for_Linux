@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN" "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>AmneziaWG Desktop</vendor>
+  <action id="org.amneziawg.desktop.manage">
+    <description>Manage AmneziaWG VPN connections</description>
+    <description xml:lang="ru">Управление VPN AmneziaWG</description>
+    <message>Authentication is required to manage VPN profiles, routing and kill switch.</message>
+    <message xml:lang="ru">Подтвердите управление VPN, маршрутами и kill switch.</message>
+    <defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_admin_keep</allow_active></defaults>
+  </action>
+  <action id="org.amneziawg.desktop.hosts">
+    <description>Edit the system hosts file</description>
+    <description xml:lang="ru">Редактирование системного файла hosts</description>
+    <message>Administrator authentication is required to edit /etc/hosts.</message>
+    <message xml:lang="ru">Подтвердите изменение системного файла /etc/hosts.</message>
+    <defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_admin</allow_active></defaults>
+  </action>
+  <action id="org.amneziawg.desktop.secrets">
+    <description>Access AmneziaWG private keys</description>
+    <description xml:lang="ru">Доступ к приватным ключам AmneziaWG</description>
+    <message>Authentication is required to view or export VPN private keys.</message>
+    <message xml:lang="ru">Подтвердите доступ к приватным ключам VPN.</message>
+    <defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_admin_keep</allow_active></defaults>
+  </action>
+</policyconfig>

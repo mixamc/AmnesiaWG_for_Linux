@@ -1,0 +1,5 @@
+[D-BUS Service]
+Name=org.amneziawg.Desktop1
+Exec=/usr/lib/awgdesktop/awgd
+User=root
+SystemdService=awgdesktop.service
